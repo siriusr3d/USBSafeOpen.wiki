@@ -10,6 +10,6 @@ This is a batch script file to open USB storage devices safely without executing
 
 ### Screenshots
 
-![Scaning for USB Devices](https://github.com/siriusr3d/USBSafeOpen/blob/master/img/scaning.png)
+![Scanning for USB Devices](https://github.com/siriusr3d/USBSafeOpen/blob/master/img/scanning.png)
 
 ![Options to select attached USB Storage devices](https://github.com/siriusr3d/USBSafeOpen/blob/master/img/drive_select.png)
